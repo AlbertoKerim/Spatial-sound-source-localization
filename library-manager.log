@@ -1,0 +1,206 @@
+Loading the ModusToolbox Technology Packs and Early Access Packs
+Finished loading the ModusToolbox Technology Packs and Early Access Packs (0 ms)
+Loading the tools information
+Finished loading the tools information (2 ms)
+Loading the application in directory '/Users/bkosovic/mtw/PDM_PCM_Audio'
+using cached data from file '/Users/bkosovic/mtw/PDM_PCM_Audio/.mtbqueryapi'
+creating application information from 'get_app_info' data
+finished creating application information from 'get_app_info' data (4 ms)
+Finished loading the application data (294 ms total, 0 make)
+Loading asset repository references
+Finished loading the asset repository references (42 ms)
+Loading the manifest data
+Online Content mode has been enabled by default.
+Loading super manfiest files from all sources
+Getting manifests from remote and/or local sources
+Processing system manifest 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Downloading super manifest file 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Finished loading super manifest files from all sources
+Finished download of file 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Starting to parse super manifest with URL 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Finished parsing super manifest with URL 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Altia-Marketing/altia-ce-manifest/raw/main/altia-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-ce-manifest/raw/main/avnet-iotc-mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/CyberonEBU/cyberon-mtb-ce-manifest/raw/main/cyberon-mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/edgeimpulse/edgeimpulse-ce-manifest/raw/main/edgeimpulse-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/golioth/mtb-golioth-ce-manifest/raw/main/mtb-golioth-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/memfault/mtb-memfault-ce-manifest/raw/main/mtb-memfault-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/mtb-ce-manifest-fv2-rtlabs.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-ce-manifest/raw/main/rutronik-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/sensiml/sensiml-ce-manifest/raw/main/sensiml-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-mw-manifest/raw/main/avnet-iotc-mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/CyberonEBU/cyberon-mtb-mw-manifest/raw/main/cyberon-mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/golioth/mtb-golioth-mw-manifest/raw/main/mtb-golioth-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/memfault/mtb-memfault-mw-manifest/raw/main/mtb-memfault-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/rtlabs-mtb-mw-manifest-fw2-rtlabs.xml'
+Downloading manifest file 'https://github.com/sensiml/sensiml-mw-manifest/raw/main/sensiml-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Finished download of file 'https://github.com/Altia-Marketing/altia-ce-manifest/raw/main/altia-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-ce-manifest/raw/main/avnet-iotc-mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/CyberonEBU/cyberon-mtb-ce-manifest/raw/main/cyberon-mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/edgeimpulse/edgeimpulse-ce-manifest/raw/main/edgeimpulse-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/golioth/mtb-golioth-ce-manifest/raw/main/mtb-golioth-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/memfault/mtb-memfault-ce-manifest/raw/main/mtb-memfault-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/mtb-ce-manifest-fv2-rtlabs.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-ce-manifest/raw/main/rutronik-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/sensiml/sensiml-ce-manifest/raw/main/sensiml-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-mw-manifest/raw/main/avnet-iotc-mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/CyberonEBU/cyberon-mtb-mw-manifest/raw/main/cyberon-mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/golioth/mtb-golioth-mw-manifest/raw/main/mtb-golioth-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/memfault/mtb-memfault-mw-manifest/raw/main/mtb-memfault-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/rtlabs-mtb-mw-manifest-fw2-rtlabs.xml'
+Finished download of file 'https://github.com/sensiml/sensiml-mw-manifest/raw/main/sensiml-mw-manifest-fv2.xml'
+Finished loading the manifest data (1074 ms)
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+0 error(s), 0 warning(s)
+Successfully acquired the information.
+Requested to remove the asset 'CMSIS-DSP'.
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Requested to update the asset 'cmsis'.
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Requested to remove the asset 'cmsis'.
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Requested to update the asset 'cmsis'.
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Requested to remove the asset 'cmsis'.
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+
+Changelog for project "PDM_PCM_Audio":
+CMSIS-DSP version v1.10.1 removed
+
+Click "Update" to commit the changesUpdating application "PDM_PCM_Audio" ...
+Starting to commit changes to the filesystem and project 'mtb-example-psoc6-pdm-pcm'.
+Removed the file '/Users/bkosovic/mtw/PDM_PCM_Audio/deps/CMSIS-DSP.mtb'.
+Git#0>Starting: git -C /Users/bkosovic/mtw/mtb_shared/CY8CKIT-028-SENSE/release-v1.1.0 -c advice.detachedHead=false checkout --progress release-v1.1.0
+Git#1>Starting: git -C /Users/bkosovic/mtw/mtb_shared/retarget-io/release-v1.7.0 -c advice.detachedHead=false checkout --progress release-v1.7.0
+Git#2>Starting: git -C /Users/bkosovic/mtw/mtb_shared/audio-codec-wm8960/release-v1.0.0 -c advice.detachedHead=false checkout --progress release-v1.0.0
+Git#3>Starting: git -C /Users/bkosovic/mtw/mtb_shared/BMI160_driver/bmi160_v3.9.1 -c advice.detachedHead=false checkout --progress bmi160_v3.9.1
+Git#0>HEAD is now at a2a3b31 Upload CY8CKIT-028-SENSE [2542]
+Git#0>Success: git -C /Users/bkosovic/mtw/mtb_shared/CY8CKIT-028-SENSE/release-v1.1.0 -c advice.detachedHead=false checkout --progress release-v1.1.0
+Finished processing CY8CKIT-028-SENSE
+Git#4>Starting: git -C /Users/bkosovic/mtw/mtb_shared/BMM150-Sensor-API/bmm150_v2.0.0 -c advice.detachedHead=false checkout --progress bmm150_v2.0.0
+Git#1>HEAD is now at 9dd4eeb Upload retarget-io [3062]
+Git#1>Success: git -C /Users/bkosovic/mtw/mtb_shared/retarget-io/release-v1.7.0 -c advice.detachedHead=false checkout --progress release-v1.7.0
+Finished processing retarget-io
+Git#5>Starting: git -C /Users/bkosovic/mtw/mtb_shared/cat1cm0p/release-v1.8.0 -c advice.detachedHead=false checkout --progress release-v1.8.0
+Git#2>HEAD is now at f0fd20c Upload audio-codec-wm8960 1.0.0.23328
+Git#2>Success: git -C /Users/bkosovic/mtw/mtb_shared/audio-codec-wm8960/release-v1.0.0 -c advice.detachedHead=false checkout --progress release-v1.0.0
+Finished processing audio-codec-wm8960
+Git#6>Starting: git -C /Users/bkosovic/mtw/mtb_shared/cmsis/release-v5.8.2 -c advice.detachedHead=false checkout --progress release-v5.8.2
+Git#3>HEAD is now at 3ac7bb6 Updated to v3.9.1. Fixed bugs in the sensor configuration. Added examples. Updated the callback interfaces.
+Git#3>Success: git -C /Users/bkosovic/mtw/mtb_shared/BMI160_driver/bmi160_v3.9.1 -c advice.detachedHead=false checkout --progress bmi160_v3.9.1
+Finished processing BMI160_driver
+Git#7>Starting: git -C /Users/bkosovic/mtw/mtb_shared/core-lib/release-v1.4.3 -c advice.detachedHead=false checkout --progress release-v1.4.3
+Git#4>HEAD is now at a20641f Updated README.md
+Git#4>Success: git -C /Users/bkosovic/mtw/mtb_shared/BMM150-Sensor-API/bmm150_v2.0.0 -c advice.detachedHead=false checkout --progress bmm150_v2.0.0
+Finished processing BMM150-Sensor-API
+Git#8>Starting: git -C /Users/bkosovic/mtw/mtb_shared/core-make/release-v3.6.1 -c advice.detachedHead=false checkout --progress release-v3.6.1
+Git#5>HEAD is now at bc2632e Upload cat1cm0p 1.8.0.508 [3108]
+Git#5>Success: git -C /Users/bkosovic/mtw/mtb_shared/cat1cm0p/release-v1.8.0 -c advice.detachedHead=false checkout --progress release-v1.8.0
+Finished processing cat1cm0p
+Git#9>Starting: git -C /Users/bkosovic/.modustoolbox/global/device-db/release-v4.23.0 -c advice.detachedHead=false checkout --progress release-v4.23.0
+Git#6>HEAD is now at 89700d7 Upload cmsis 5.8.2.133 [3108]
+Git#6>Success: git -C /Users/bkosovic/mtw/mtb_shared/cmsis/release-v5.8.2 -c advice.detachedHead=false checkout --progress release-v5.8.2
+Finished processing cmsis
+Git#10>Starting: git -C /Users/bkosovic/mtw/mtb_shared/display-oled-ssd1306/release-v1.0.3 -c advice.detachedHead=false checkout --progress release-v1.0.3
+Git#7>HEAD is now at 1603b9b Upload core-lib [3062]
+Git#7>Success: git -C /Users/bkosovic/mtw/mtb_shared/core-lib/release-v1.4.3 -c advice.detachedHead=false checkout --progress release-v1.4.3
+Finished processing core-lib
+Git#11>Starting: git -C /Users/bkosovic/mtw/mtb_shared/mtb-hal-cat1/release-v2.7.1 -c advice.detachedHead=false checkout --progress release-v2.7.1
+Git#8>HEAD is now at ec21aff Upload core-make 3.6.1.6907 [3497]
+Git#8>Success: git -C /Users/bkosovic/mtw/mtb_shared/core-make/release-v3.6.1 -c advice.detachedHead=false checkout --progress release-v3.6.1
+Finished processing core-make
+Git#12>Starting: git -C /Users/bkosovic/mtw/mtb_shared/mtb-pdl-cat1/release-v3.16.0 -c advice.detachedHead=false checkout --progress release-v3.16.0
+Git#9>HEAD is now at e3762d56 Upload device-db 4.23.0.8202 [3542]
+Git#10>HEAD is now at 4159a61 Upload display-oled-ssd1306 [2752]
+Git#10>Success: git -C /Users/bkosovic/mtw/mtb_shared/display-oled-ssd1306/release-v1.0.3 -c advice.detachedHead=false checkout --progress release-v1.0.3
+Finished processing display-oled-ssd1306
+Git#13>Starting: git -C /Users/bkosovic/mtw/mtb_shared/recipe-make-cat1a/release-v2.5.0 -c advice.detachedHead=false checkout --progress release-v2.5.0
+Git#9>Success: git -C /Users/bkosovic/.modustoolbox/global/device-db/release-v4.23.0 -c advice.detachedHead=false checkout --progress release-v4.23.0
+Finished processing device-db
+Git#14>Starting: git -C /Users/bkosovic/mtw/mtb_shared/sensor-orientation-bmx160/release-v1.0.2 -c advice.detachedHead=false checkout --progress release-v1.0.2
+Git#11>HEAD is now at ce54d03 Upload mtb-hal-cat1 [3502]
+Git#11>Success: git -C /Users/bkosovic/mtw/mtb_shared/mtb-hal-cat1/release-v2.7.1 -c advice.detachedHead=false checkout --progress release-v2.7.1
+Finished processing mtb-hal-cat1
+Git#15>Starting: git -C /Users/bkosovic/mtw/mtb_shared/sensor-xensiv-dps3xx/release-v1.0.1 -c advice.detachedHead=false checkout --progress release-v1.0.1
+Git#12>HEAD is now at cd9299b Upload mtb-pdl-cat1 3.16.0.40964 [3403]
+Git#12>Success: git -C /Users/bkosovic/mtw/mtb_shared/mtb-pdl-cat1/release-v3.16.0 -c advice.detachedHead=false checkout --progress release-v3.16.0
+Finished processing mtb-pdl-cat1
+Git#13>HEAD is now at 5fde30e Upload recipe-make-cat1a 2.5.0.6814 [3455]
+Git#13>Success: git -C /Users/bkosovic/mtw/mtb_shared/recipe-make-cat1a/release-v2.5.0 -c advice.detachedHead=false checkout --progress release-v2.5.0
+Finished processing recipe-make-cat1a
+Git#14>HEAD is now at 153836e Upload sensor-orientation-bmx160 [1796]
+Git#14>Success: git -C /Users/bkosovic/mtw/mtb_shared/sensor-orientation-bmx160/release-v1.0.2 -c advice.detachedHead=false checkout --progress release-v1.0.2
+Finished processing sensor-orientation-bmx160
+Git#15>HEAD is now at 26934ea Upload sensor-xensiv-dps3xx [3135]
+Git#15>Success: git -C /Users/bkosovic/mtw/mtb_shared/sensor-xensiv-dps3xx/release-v1.0.1 -c advice.detachedHead=false checkout --progress release-v1.0.1
+Finished processing sensor-xensiv-dps3xx
+Successfully committed changes to the project 'mtb-example-psoc6-pdm-pcm'.
+0 error(s), 0 warning(s)
+Successfully updated application "PDM_PCM_Audio"
+
+Starting to refresh dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+Refreshed all dependencies for project 'mtb-example-psoc6-pdm-pcm'.
+
+Summary:
+Successfully updated application "PDM_PCM_Audio"
+Successfully refreshed dependencies.
+Done.

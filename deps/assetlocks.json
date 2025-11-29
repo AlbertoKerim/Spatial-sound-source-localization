@@ -1,0 +1,50 @@
+[
+    {
+        "asset-name": "audio-codec-wm8960",
+        "locked-commit": "release-v1.0.0"
+    },
+    {
+        "asset-name": "cat1cm0p",
+        "locked-commit": "release-v1.8.0"
+    },
+    {
+        "asset-name": "cmsis",
+        "locked-commit": "release-v5.8.2"
+    },
+    {
+        "asset-name": "core-lib",
+        "locked-commit": "release-v1.4.3"
+    },
+    {
+        "asset-name": "core-make",
+        "locked-commit": "release-v3.6.1"
+    },
+    {
+        "asset-name": "device-db",
+        "locked-commit": "release-v4.23.0"
+    },
+    {
+        "asset-name": "display-oled-ssd1306",
+        "locked-commit": "release-v1.0.3"
+    },
+    {
+        "asset-name": "mtb-hal-cat1",
+        "locked-commit": "release-v2.7.1"
+    },
+    {
+        "asset-name": "mtb-pdl-cat1",
+        "locked-commit": "release-v3.16.0"
+    },
+    {
+        "asset-name": "recipe-make-cat1a",
+        "locked-commit": "release-v2.5.0"
+    },
+    {
+        "asset-name": "sensor-orientation-bmx160",
+        "locked-commit": "release-v1.0.2"
+    },
+    {
+        "asset-name": "sensor-xensiv-dps3xx",
+        "locked-commit": "release-v1.0.1"
+    }
+]
